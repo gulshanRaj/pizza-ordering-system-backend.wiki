@@ -35,3 +35,5 @@ sizeId
 /topping/id
 /crust - get/post/put/delete
 /crust/id
+
+Badge url - https://github.com/gulshanRaj/pizza-ordering-system-backend/workflows/Deploy/badge.svg
